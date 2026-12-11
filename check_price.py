@@ -2,7 +2,7 @@ import os
 import requests
 
 TOKEN = os.environ["PUSHPLUS_TOKEN"]
-LIMIT = 100000  # 测试用，成功后改成 40000
+LIMIT = 40000  # 测试用，成功后改成 40000
 
 
 def get_price(coin_id):
